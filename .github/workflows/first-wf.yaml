@@ -1,0 +1,19 @@
+name: first workflow
+
+
+on: push
+
+
+jobs:
+  print_name:
+    runs-on: self-hosted
+    steps:
+      - name: print msg
+        run: echo "jo"
+
+
+      - name: create file
+        run: touch file.txt
+
+
+   
